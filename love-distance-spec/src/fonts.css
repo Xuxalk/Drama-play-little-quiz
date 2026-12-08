@@ -1,0 +1,176 @@
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-01.woff2") format("woff2");
+  unicode-range: U+20, U+21, U+22;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-02.woff2") format("woff2");
+  unicode-range: U+60;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-03.woff2") format("woff2");
+  unicode-range: U+9699;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-04.woff2") format("woff2");
+  unicode-range: U+4E, U+3011, U+4E24, U+4E48, U+4E5F, U+4E8B, U+4EA4, U+4EAB, U+4ED6, U+4EF6, U+4EFB, U+4F55, U+4F7F, U+4FDD, U+505A, U+5171, U+5177, U+5229, U+522B, U+5373, U+53BB, U+53CA, U+53CD, U+573A, U+57CE, U+58F0, U+590D, U+5934, U+5B8C, U+5BB9, U+5BFC, U+5C11, U+5C31, U+5DF2, U+5E38, U+5E76, U+5E94, U+5EFA, U+5F71, U+5F97, U+60F3, U+611F, U+6253, U+6301, U+6392, U+652F, U+653E, U+661F, U+671F, U+672F, U+6761, U+6807, U+6837, U+6B22, U+6B64, U+6BD4, U+6C14, U+6C42, U+6CA1, U+6D77, U+6D88, U+6E05, U+7136, U+7231, U+76EE, U+76F4, U+79CD, U+7A0B, U+7A7A, U+7ACB, U+7B2C, U+7ED3, U+7ED9, U+7F6E, U+800C, U+89C1, U+89E3, U+8A00, U+8BA1, U+8BA4, U+8BAE, U+8BB0, U+8BBE, U+8BFB, U+8D77, U+8DEF, U+8EAB, U+8F7D, U+8FD0, U+9009, U+90FD, U+91CC, U+91CD, U+91CF, U+96C6, U+FF1F;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-05.woff2") format("woff2");
+  unicode-range: U+5076, U+5F03, U+5F84, U+62D2, U+695A, U+795D, U+9178;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-06.woff2") format("woff2");
+  unicode-range: U+4E45, U+4E89, U+4EAE, U+4F34, U+4F59, U+5047, U+505C, U+5267, U+5374, U+53E6, U+5426, U+542F, U+5473, U+591F, U+5C42, U+5DEE, U+5E0C, U+5EA7, U+5F02, U+5FF5, U+65E9, U+665A, U+68A6, U+6C38, U+7968, U+7D27, U+7EB3, U+7EE7, U+7FFB, U+8BB2, U+8C01, U+8C08, U+8D1F, U+8DA3, U+949F, U+9C9C;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-07.woff2") format("woff2");
+  unicode-range: U+23, U+3D, U+4EEA, U+5348, U+5360, U+547C, U+56FA, U+5B87, U+5C3A, U+5E8A, U+6015, U+602A, U+6162, U+62B1, U+6563, U+675F, U+67D0, U+684C, U+6C89, U+751A, U+7F29, U+804A, U+8651, U+8D25, U+8DDD, U+91CA, U+9694, U+9ED8;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-08.woff2") format("woff2");
+  unicode-range: U+5E, U+5435, U+5E18, U+813E;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-09.woff2") format("woff2");
+  unicode-range: U+4E32, U+5ACC, U+7275, U+90BB, U+9897;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-10.woff2") format("woff2");
+  unicode-range: U+26, U+3C, U+3E, U+4E4E, U+51B7, U+523B, U+5385, U+53E5, U+5438, U+5750, U+5C01, U+5C4B, U+5C4F, U+5FD8, U+6025, U+613F, U+6298, U+62A2, U+62E5, U+6682, U+6982, U+706F, U+76DB, U+7A97, U+8089, U+8138, U+867D, U+8BEF, U+8DF3, U+8F6E, U+9192, U+9644, U+9759, U+9760, U+9910;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-11.woff2") format("woff2");
+  unicode-range: U+2B, U+40, U+300B, U+4E16, U+4E66, U+4E91, U+4E92, U+4E9B, U+4EC0, U+4ECA, U+4F46, U+4F4E, U+503C, U+513F, U+5148, U+518D, U+51C6, U+51E0, U+5341, U+53CC, U+53D7, U+53D8, U+53EA, U+5404, U+5417, U+5427, U+559C, U+5668, U+56ED, U+5904, U+592A, U+59CB, U+5B58, U+5DF1, U+5E97, U+5F15, U+5F20, U+5F62, U+5F88, U+5FC5, U+623F, U+627E, U+628A, U+62E9, U+6362, U+6539, U+6574, U+672A, U+6A21, U+6B65, U+6BCF, U+7403, U+754C, U+7559, U+7740, U+786E, U+7AEF, U+7EA6, U+8003, U+81F3, U+822A, U+8BA9, U+8BB8, U+8BC6, U+8BD5, U+8BE5, U+8D70, U+8DB3, U+8FBE, U+8FD1, U+8FDE, U+9001, U+90A3, U+914D, U+9645, U+9700, U+975E, U+97F3;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-12.woff2") format("woff2");
+  unicode-range: U+24, U+53E0, U+543B, U+5BD3, U+5F7C, U+7EEA, U+94C3;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-13.woff2") format("woff2");
+  unicode-range: U+6A90;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-14.woff2") format("woff2");
+  unicode-range: U+5B99, U+6070, U+6572, U+6795, U+8180, U+853D;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-15.woff2") format("woff2");
+  unicode-range: U+6512;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-16.woff2") format("woff2");
+  unicode-range: U+606D, U+62AC, U+6324, U+81C2, U+9022;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-17.woff2") format("woff2");
+  unicode-range: U+27, U+28, U+29, U+2A, U+2C, U+2D, U+2E, U+2F, U+30, U+31, U+32, U+33, U+34, U+35, U+36, U+37, U+38, U+39, U+3A, U+3B, U+3F, U+41, U+42, U+43, U+44, U+45, U+46, U+47, U+48, U+49, U+4A, U+4B, U+4C, U+4D, U+4F, U+50, U+51, U+52, U+53, U+54, U+55, U+56, U+57, U+58, U+59, U+5A, U+5B, U+5D, U+61, U+62, U+63, U+64, U+65, U+66, U+67, U+68, U+69, U+6A, U+6B, U+6C, U+6D, U+6E, U+6F, U+70, U+71, U+72, U+73, U+74, U+75, U+76, U+77, U+78, U+79, U+7A, U+7B, U+7D, U+3001, U+3002, U+4E00, U+4E2D, U+65B0, U+65E5, U+6708, U+6709, U+70B9, U+7684, U+FF0C, U+FF1A;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-18.woff2") format("woff2");
+  unicode-range: U+8258;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-19.woff2") format("woff2");
+  unicode-range: U+25, U+5F, U+7C;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-20.woff2") format("woff2");
+  unicode-range: U+300D, U+4F38, U+5141, U+5F04, U+6270, U+6846, U+6BEB, U+78B0, U+80A9, U+8239, U+8F68, U+8FA8, U+966A;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-21.woff2") format("woff2");
+  unicode-range: U+4E14, U+4E49, U+4EC5, U+4F3C, U+4F4F, U+4FBF, U+5019, U+5145, U+5178, U+5212, U+534A, U+542C, U+54CD, U+54EA, U+5883, U+5931, U+5947, U+5957, U+5B83, U+5C14, U+5C1A, U+5C45, U+5C5E, U+5F80, U+5FD7, U+601D, U+62C9, U+62CD, U+6309, U+6545, U+65C5, U+666E, U+671B, U+6821, U+6BB5, U+6C99, U+6D4B, U+6D6A, U+6E29, U+6EE1, U+6F2B, U+72EC, U+753B, U+773C, U+77ED, U+79BB, U+79EF, U+7B11, U+7B54, U+7EC8, U+7EDD, U+7EED, U+80CC, U+89C9, U+8BC9, U+8C61, U+8FB9, U+8FD4, U+8FDC, U+95ED, U+968F, U+96BE, U+9884, U+98DE, U+FF1B;
+}
+@font-face {
+  font-family: "Noto Sans SC Embedded";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/noto-sans-sc-22.woff2") format("woff2");
+  unicode-range: U+4E09, U+4E0A, U+4E0B, U+4E0D, U+4E13, U+4E2A, U+4E3A, U+4E4B, U+4E86, U+4E8E, U+4EBA, U+4EE5, U+4EEC, U+4F1A, U+4F53, U+4F60, U+4FE1, U+5165, U+5168, U+516C, U+5173, U+5176, U+5185, U+51FA, U+5206, U+5230, U+524D, U+52A8, U+53D1, U+53EF, U+53F7, U+540C, U+540D, U+540E, U+544A, U+548C, U+56DE, U+56FD, U+56FE, U+5728, U+5730, U+5916, U+591A, U+5927, U+5929, U+597D, U+5982, U+5B50, U+5B66, U+5B89, U+5B9A, U+5B9E, U+5BA2, U+5BB6, U+5BF9, U+5C0F, U+5DE5, U+5E02, U+5E73, U+5E74, U+5EA6, U+5F00, U+5F0F, U+5F53, U+5FC3, U+606F, U+60C5, U+610F, U+6210, U+6211, U+624B, U+6280, U+62A5, U+63A5, U+63D0, U+6536, U+6587, U+65B9, U+65E0, U+65F6, U+660E, U+662F, U+66F4, U+6700, U+672C, U+673A, U+6765, U+679C, U+6B21, U+6B63, U+6CD5, U+6D3B, U+7247, U+7269, U+7279, U+73B0, U+7406, U+751F, U+7528, U+7535, U+76F8, U+770B, U+77E5, U+79D1, U+7B49, U+7CFB, U+7EBF, U+7ECF, U+80FD, U+81EA, U+884C, U+8981, U+8BDD, U+8BF4, U+8BF7, U+8FC7, U+8FD8, U+8FD9, U+8FDB, U+901A, U+9053, U+90E8, U+957F, U+95E8, U+95EE, U+95F4, U+9762, U+9875, U+9898, U+FF01, U+FF09;
+}

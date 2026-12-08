@@ -1,0 +1,465 @@
+{
+  "unit": "meter",
+  "normal": [
+    {
+      "id": "R00",
+      "S": 0,
+      "minMeters": 0,
+      "maxMeters": 0.0025,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "在你的爱情里，空气都是多余的。"
+    },
+    {
+      "id": "R01",
+      "S": 1,
+      "minMeters": 0.0025,
+      "maxMeters": 0.0075,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "你们之间的空隙，甚至容不下一句晚安。"
+    },
+    {
+      "id": "R02",
+      "S": 2,
+      "minMeters": 0.0075,
+      "maxMeters": 0.0125,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "建议两个人共用一个坐标。"
+    },
+    {
+      "id": "R03",
+      "S": 3,
+      "minMeters": 0.0125,
+      "maxMeters": 0.0175,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "如果思念具有体积，你们早就没有了距离。"
+    },
+    {
+      "id": "R04",
+      "S": 4,
+      "minMeters": 0.0175,
+      "maxMeters": 0.025,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "你喜欢爱情发生在肉眼几乎无法分辨的间隙里。"
+    },
+    {
+      "id": "R05",
+      "S": 5,
+      "minMeters": 0.025,
+      "maxMeters": 0.04,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "再靠近一点，就看不清对方的脸了。"
+    },
+    {
+      "id": "R06",
+      "S": 6,
+      "minMeters": 0.04,
+      "maxMeters": 0.065,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "你希望先感受到对方的呼吸，再听见对方的声音。"
+    },
+    {
+      "id": "R07",
+      "S": 7,
+      "minMeters": 0.065,
+      "maxMeters": 0.1,
+      "maxInclusive": false,
+      "theme": "contact",
+      "themeName": "毫无间隙",
+      "description": "有些话不必大声说，反正你们离得足够近。"
+    },
+    {
+      "id": "R08",
+      "S": 8,
+      "minMeters": 0.1,
+      "maxMeters": 0.15,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "爱情应该发生在一个可以随时接吻的半径里。"
+    },
+    {
+      "id": "R09",
+      "S": 9,
+      "minMeters": 0.15,
+      "maxMeters": 0.215,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "你大概永远不会嫌弃另一半抢走自己的枕头。"
+    },
+    {
+      "id": "R10",
+      "S": 10,
+      "minMeters": 0.215,
+      "maxMeters": 0.3,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "你喜欢把漫长的一天折叠进一个拥抱里。"
+    },
+    {
+      "id": "R11",
+      "S": 11,
+      "minMeters": 0.3,
+      "maxMeters": 0.4,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "即使世界一言不发，你也希望身边有人。"
+    },
+    {
+      "id": "R12",
+      "S": 12,
+      "minMeters": 0.4,
+      "maxMeters": 0.525,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "这是低头可以牵手，抬头可以接吻的距离。"
+    },
+    {
+      "id": "R13",
+      "S": 13,
+      "minMeters": 0.525,
+      "maxMeters": 0.7,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "世界很大，但你希望爱人始终在一条手臂之内。"
+    },
+    {
+      "id": "R14",
+      "S": 14,
+      "minMeters": 0.7,
+      "maxMeters": 0.85,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "两个人并肩走路，偶尔碰到彼此的肩膀。"
+    },
+    {
+      "id": "R15",
+      "S": 15,
+      "minMeters": 0.85,
+      "maxMeters": 0.95,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "足够容纳两个人和他们各自的一点小脾气。"
+    },
+    {
+      "id": "R16",
+      "S": 16,
+      "minMeters": 0.95,
+      "maxMeters": 1.1,
+      "maxInclusive": false,
+      "theme": "reach",
+      "themeName": "伸手可及",
+      "description": "一张餐桌的两端，盛着两个人的一日三餐。"
+    },
+    {
+      "id": "R17",
+      "S": 17,
+      "minMeters": 1.1,
+      "maxMeters": 1.35,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "一张床上，可以容纳两个完全不同的梦。"
+    },
+    {
+      "id": "R18",
+      "S": 18,
+      "minMeters": 1.35,
+      "maxMeters": 1.75,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "各自翻动书页，偶尔抬头确认对方还在。"
+    },
+    {
+      "id": "R19",
+      "S": 19,
+      "minMeters": 1.75,
+      "maxMeters": 2.5,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "最好的陪伴，有时只是房间里另一处亮着的灯。"
+    },
+    {
+      "id": "R20",
+      "S": 20,
+      "minMeters": 2.5,
+      "maxMeters": 4,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "你在沙发上，对方在窗边，生活恰好发生在中间。"
+    },
+    {
+      "id": "R21",
+      "S": 21,
+      "minMeters": 4,
+      "maxMeters": 10,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "你们可以关上各自的门，也可以随时敲响对方的门。"
+    },
+    {
+      "id": "R22",
+      "S": 22,
+      "minMeters": 10,
+      "maxMeters": 32.5,
+      "maxInclusive": false,
+      "theme": "home",
+      "themeName": "同一屋檐",
+      "description": "爱情不必占满整套房子，留一间房给自己也很好。"
+    },
+    {
+      "id": "R23",
+      "S": 23,
+      "minMeters": 32.5,
+      "maxMeters": 125,
+      "maxInclusive": false,
+      "theme": "neighborhood",
+      "themeName": "生活附近",
+      "description": "做一对相爱的邻居，记得偶尔串门。"
+    },
+    {
+      "id": "R24",
+      "S": 24,
+      "minMeters": 125,
+      "maxMeters": 600,
+      "maxInclusive": false,
+      "theme": "neighborhood",
+      "themeName": "生活附近",
+      "description": "想见你的时候，出门不必考虑交通工具。"
+    },
+    {
+      "id": "R25",
+      "S": 25,
+      "minMeters": 600,
+      "maxMeters": 3000,
+      "maxInclusive": false,
+      "theme": "neighborhood",
+      "themeName": "生活附近",
+      "description": "爱情最好是一段散步的距离，而不是散步的全部。"
+    },
+    {
+      "id": "R26",
+      "S": 26,
+      "minMeters": 3000,
+      "maxMeters": 12500,
+      "maxInclusive": false,
+      "theme": "neighborhood",
+      "themeName": "生活附近",
+      "description": "各自生活在城市里，偶尔为彼此改变今天的路线。"
+    },
+    {
+      "id": "R27",
+      "S": 27,
+      "minMeters": 12500,
+      "maxMeters": 60000,
+      "maxInclusive": false,
+      "theme": "far",
+      "themeName": "远方的人",
+      "description": "你们共享同一座城市，却不必共享每一个下午。"
+    },
+    {
+      "id": "R28",
+      "S": 28,
+      "minMeters": 60000,
+      "maxMeters": 300000,
+      "maxInclusive": false,
+      "theme": "far",
+      "themeName": "远方的人",
+      "description": "见面需要一点计划，想念不需要。"
+    },
+    {
+      "id": "R29",
+      "S": 29,
+      "minMeters": 300000,
+      "maxMeters": 1250000,
+      "maxInclusive": false,
+      "theme": "far",
+      "themeName": "远方的人",
+      "description": "你喜欢拥有自己的日常，和一个值得出发的远方。"
+    },
+    {
+      "id": "R30",
+      "S": 30,
+      "minMeters": 1250000,
+      "maxMeters": 5000000,
+      "maxInclusive": false,
+      "theme": "far",
+      "themeName": "远方的人",
+      "description": "比起形影不离，你更喜欢久别重逢时的第一眼。"
+    },
+    {
+      "id": "R31",
+      "S": 31,
+      "minMeters": 5000000,
+      "maxMeters": 19000000,
+      "maxInclusive": false,
+      "theme": "earth",
+      "themeName": "地球及其之外",
+      "description": "你的早安，可以成为另一个人的晚安。"
+    },
+    {
+      "id": "R32",
+      "S": 32,
+      "minMeters": 19000000,
+      "maxMeters": 65000000,
+      "maxInclusive": false,
+      "theme": "earth",
+      "themeName": "地球及其之外",
+      "description": "一颗地球似乎已经不足以安放你们各自的生活。"
+    },
+    {
+      "id": "R33",
+      "S": 33,
+      "minMeters": 65000000,
+      "maxMeters": 250000000,
+      "maxInclusive": false,
+      "theme": "earth",
+      "themeName": "地球及其之外",
+      "description": "建议把约会地点定在地球大气层以外。"
+    },
+    {
+      "id": "R34",
+      "S": 34,
+      "minMeters": 250000000,
+      "maxMeters": 700000000,
+      "maxInclusive": false,
+      "theme": "earth",
+      "themeName": "地球及其之外",
+      "description": "月亮和地球也没有住在一起。"
+    },
+    {
+      "id": "R35",
+      "S": 35,
+      "minMeters": 700000000,
+      "maxMeters": 2000000000,
+      "maxInclusive": false,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "你们的爱情暂时不支持上门配送。"
+    },
+    {
+      "id": "R36",
+      "S": 36,
+      "minMeters": 2000000000,
+      "maxMeters": 5500000000,
+      "maxInclusive": false,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "两艘各有目的地的飞船，偶尔交换一下航行日志。"
+    },
+    {
+      "id": "R37",
+      "S": 37,
+      "minMeters": 5500000000,
+      "maxMeters": 11500000000,
+      "maxInclusive": false,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "对你而言，保持新鲜感可能需要一点天文学知识。"
+    },
+    {
+      "id": "R38",
+      "S": 38,
+      "minMeters": 11500000000,
+      "maxMeters": 22500000000,
+      "maxInclusive": false,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "请提前预约下一次拥抱，并预留充足的星际交通时间。"
+    },
+    {
+      "id": "R39",
+      "S": 39,
+      "minMeters": 22500000000,
+      "maxMeters": 40000000000,
+      "maxInclusive": false,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "我爱你，但请不要随意进入我的运行轨道。"
+    },
+    {
+      "id": "R40",
+      "S": 40,
+      "minMeters": 40000000000,
+      "maxMeters": 50000000000,
+      "maxInclusive": true,
+      "theme": "space",
+      "themeName": "宇宙尺度",
+      "description": "祝你们相爱，也祝你们各自成为一颗完整的星球。"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "N1",
+      "H": 10,
+      "minS": 0,
+      "maxS": 2,
+      "minMeters": -0.15,
+      "maxMeters": -0.12,
+      "maxInclusive": false,
+      "theme": "negative",
+      "themeName": "测量异常",
+      "description": "经反复测量，结果无误。"
+    },
+    {
+      "id": "N2",
+      "H": 10,
+      "minS": 3,
+      "maxS": 5,
+      "minMeters": -0.12,
+      "maxMeters": -0.09,
+      "maxInclusive": false,
+      "theme": "negative",
+      "themeName": "测量异常",
+      "description": "本仪器拒绝公开具体测量过程。"
+    },
+    {
+      "id": "N3",
+      "H": 10,
+      "minS": 6,
+      "maxS": 8,
+      "minMeters": -0.09,
+      "maxMeters": -0.05,
+      "maxInclusive": false,
+      "theme": "negative",
+      "themeName": "测量异常",
+      "description": "关于这个负号，双方似乎达成了某种共识。"
+    },
+    {
+      "id": "N4",
+      "H": 9,
+      "minS": 0,
+      "maxS": 8,
+      "minMeters": -0.05,
+      "maxMeters": -0.001,
+      "maxInclusive": true,
+      "theme": "negative",
+      "themeName": "测量异常",
+      "description": "恭喜，你们发现了经典物理学尚未解释的现象。"
+    }
+  ]
+}
